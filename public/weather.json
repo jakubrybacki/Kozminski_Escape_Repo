@@ -1,10 +1,10 @@
 {
-  "condition": "sunny",
-  "conditionName": "Słonecznie",
-  "temperature": "19°C",
-  "description": "Poranek nad kampusem ALK rozjaśnia słońce, malując ZIELONE Patio w ciepłych barwach. Budynki A-D lśnią w promieniach, zapowiadając pogodny dzień.",
-  "commentary": "Słonecznie? Idealnie! Teraz zobaczmy, czy Pańskie oceny też będą tak 'słoneczne' po dzisiejszym egzaminie, czy też czeka nas grad pytań!",
-  "terrainColorTheme": "zielony",
-  "source": "Gemini (gemini-2.5-flash) via GitHub Actions",
-  "updatedAt": "2026-11-28T07:04:29.319Z"
+  "condition": "rainy",
+  "conditionName": "Deszczowo",
+  "temperature": "14°C",
+  "description": "Deszcz bębni o szklane zadaszenie Patio ALK. Kampus skąpany w chłodnym błękicie deszczu.",
+  "commentary": "„Żadnych wymówek przez deszcz! Prawdziwy menedżer zdaje egzamin w każdą pogodę!”",
+  "terrainColorTheme": "niebieski",
+  "source": "Fallback / Auto-symulacja (Błąd API: {\"error\":{\"code\":400,\"message\":\"API key not valid. Please pass a valid API key.\",\"status\":\"INVALID_ARGUMENT\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.ErrorInfo\",\"reason\":\"API_KEY_INVALID\",\"domain\":\"googleapis.com\",\"metadata\":{\"service\":\"generativelanguage.googleapis.com\"}},{\"@type\":\"type.googleapis.com/google.rpc.LocalizedMessage\",\"locale\":\"en-US\",\"message\":\"API key not valid. Please pass a valid API key.\"}]}})",
+  "updatedAt": "2026-11-28T19:45:05.185Z"
 }
