@@ -1,10 +1,10 @@
 {
-  "condition": "rainy",
-  "conditionName": "Deszczowo",
-  "temperature": "14°C",
-  "description": "Deszcz bębni o szklane zadaszenie Patio ALK. Kampus skąpany w chłodnym błękicie deszczu.",
-  "commentary": "„Żadnych wymówek przez deszcz! Prawdziwy menedżer zdaje egzamin w każdą pogodę!”",
-  "terrainColorTheme": "niebieski",
+  "condition": "night",
+  "conditionName": "Noc",
+  "temperature": "9°C",
+  "description": "Noc nad Pragą Północ i kampusem Koźmińskiego. Korytarze opustoszały, a teren spowija czerń nocy.",
+  "commentary": "„Nocna sesja w Bibliotece ALK? Lepiej zbieraj ECTS przed świtem!”",
+  "terrainColorTheme": "czarny",
   "source": "Fallback / Auto-symulacja (Błąd API: {\"error\":{\"code\":400,\"message\":\"API key not valid. Please pass a valid API key.\",\"status\":\"INVALID_ARGUMENT\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.ErrorInfo\",\"reason\":\"API_KEY_INVALID\",\"domain\":\"googleapis.com\",\"metadata\":{\"service\":\"generativelanguage.googleapis.com\"}},{\"@type\":\"type.googleapis.com/google.rpc.LocalizedMessage\",\"locale\":\"en-US\",\"message\":\"API key not valid. Please pass a valid API key.\"}]}})",
-  "updatedAt": "2026-12-06T06:43:46.841Z"
+  "updatedAt": "2026-12-06T20:07:51.632Z"
 }
