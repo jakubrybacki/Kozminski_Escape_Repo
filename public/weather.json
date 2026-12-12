@@ -6,5 +6,5 @@
   "commentary": "„Świetna pogoda na zaliczenie w pierwszym terminie! Zielony kampus dodaje energii!”",
   "terrainColorTheme": "zielony",
   "source": "Fallback / Auto-symulacja (Błąd API: {\"error\":{\"code\":400,\"message\":\"API key not valid. Please pass a valid API key.\",\"status\":\"INVALID_ARGUMENT\",\"details\":[{\"@type\":\"type.googleapis.com/google.rpc.ErrorInfo\",\"reason\":\"API_KEY_INVALID\",\"domain\":\"googleapis.com\",\"metadata\":{\"service\":\"generativelanguage.googleapis.com\"}},{\"@type\":\"type.googleapis.com/google.rpc.LocalizedMessage\",\"locale\":\"en-US\",\"message\":\"API key not valid. Please pass a valid API key.\"}]}})",
-  "updatedAt": "2026-12-11T09:00:41.207Z"
+  "updatedAt": "2026-12-12T05:32:16.948Z"
 }
